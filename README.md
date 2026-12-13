@@ -132,6 +132,8 @@ This indicates a strong association between delivery performance and customer sa
 
 ## 9. Tableau Dashboards
 
+**Explore the interactive dashboards:** [View on Tableau Public](https://public.tableau.com/app/profile/akash.kumar.a6688/viz/ExecutiveDeliveryPerformance/SellerPerformanceCustomerExperience)
+
 ### Dashboard 1 — Executive Delivery Performance
 
 Focuses on overall delivery performance and regional trends.
