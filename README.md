@@ -160,7 +160,13 @@ Key components:
 - Platform benchmark reference line at 8.11%
 - Customer review score comparison by delivery status
 - Top sellers to investigate
+### Dashboard 1 — Executive Delivery Performance
 
+![Executive Delivery Performance](tableau/screenshots/executive_delivery_performance.png)
+
+### Dashboard 2 — Seller Performance & Customer Experience
+
+![Seller Performance & Customer Experience](tableau/screenshots/seller_performance_customer_experience.png)
 ## 10. Business Recommendations
 
 Based on the analysis:
