@@ -193,14 +193,27 @@ These are analytical recommendations for further investigation, not confirmed ex
 olist-ecommerce-operations-analytics/
 │
 ├── README.md
+├── requirements.txt
+├── .gitignore
+│
 ├── data/
-├── sql/
+│   └── README.md
+│
 ├── python/
 │   └── etl_pipeline.py
 │
+├── sql/
+│   ├── 01_delivery_performance.sql
+│   ├── 02_monthly_delivery_trend.sql
+│   ├── 03_seller_performance.sql
+│   ├── 04_seller_priority_summary.sql
+│   └── 05_customer_experience.sql
+│
 └── tableau/
-    ├── olist_analytics.twbx
+    ├── olist_analytics_portfolio.twbx
     └── screenshots/
+        ├── executive_delivery_performance.png
+        └── seller_performance_customer_experience.png
 ```
 
 ## 13. Project Outcome
