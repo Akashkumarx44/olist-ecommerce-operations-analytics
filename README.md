@@ -208,6 +208,8 @@ Power BI Desktop, DAX, Power Query, MySQL.
 
 Download the PBIX file from the `powerbi` folder in this repository to explore the interactive dashboard in Power BI Desktop.
 
+![Power BI Dashboard](powerbi/powerbi_dashboard.png)
+
 ## 11. Business Recommendations
 
 Based on the analysis:
