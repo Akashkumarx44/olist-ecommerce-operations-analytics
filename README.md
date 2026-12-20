@@ -1,12 +1,12 @@
 # Olist E-commerce Operations & Seller Performance Intelligence
 
-An end-to-end business analytics project analyzing Brazilian e-commerce delivery performance, seller operations, and customer experience using SQL, Python, Pandas, and Tableau.
+An end-to-end business analytics project analyzing Brazilian e-commerce delivery performance, seller operations, and customer experience using SQL, Python, Pandas, Tableau, and Power BI.
 
 ## 1. Project Overview
 
 This independent analytics project uses the Olist Brazilian E-commerce Public Dataset to investigate delivery delays, regional performance, seller-level delivery reliability, and customer review scores.
 
-The objective is to transform raw e-commerce data into actionable operational insights through data validation, ETL, SQL analysis, and interactive Tableau dashboards.
+The objective is to transform raw e-commerce data into actionable operational insights through data validation, ETL, SQL analysis, and interactive dashboards.
 
 ## 2. Business Problem
 
@@ -51,6 +51,9 @@ Dataset source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 | SQLAlchemy | Database connectivity |
 | PyMySQL | MySQL connection |
 | Tableau Public | Interactive dashboards |
+| Power BI Desktop | Interactive business intelligence dashboards |
+| DAX | Measures and calculations |
+| Power Query | Data transformation |
 | GitHub | Project documentation and version control |
 
 ## 5. Data Preparation & ETL
@@ -81,10 +84,11 @@ The delivery dataset transformation included:
 | KPI | Result |
 |---|---:|
 | Eligible delivered orders | 96,470 |
+| Late deliveries | 7,826 |
+| On-time deliveries | 88,644 |
 | Late delivery rate | 8.11% |
 | On-time delivery rate | 91.89% |
 | Average delivery duration | 12.56 days |
-| Late orders | 7,826 |
 
 **Late delivery definition:** An order is classified as late when its actual customer delivery date is later than its estimated delivery date.
 
@@ -139,6 +143,7 @@ This indicates a strong association between delivery performance and customer sa
 Focuses on overall delivery performance and regional trends.
 
 Key components:
+
 - Total delivered orders
 - Late delivery rate
 - On-time delivery rate
@@ -148,28 +153,62 @@ Key components:
 - Key insights
 
 Key findings:
+
 - Overall late-delivery rate was 8.11%.
 - March 2018 recorded the highest monthly late-delivery rate at 21.36%.
 - Alagoas (AL) recorded the highest state-level late-delivery rate at 23.93%.
+
+![Executive Delivery Performance](tableau/screenshots/executive_delivery_performance.png)
 
 ### Dashboard 2 — Seller Performance & Customer Experience
 
 Focuses on seller-level delivery reliability and customer reviews.
 
 Key components:
+
 - Seller counts by priority category
 - Seller late rate versus order volume scatter plot
 - Platform benchmark reference line at 8.11%
 - Customer review score comparison by delivery status
 - Top sellers to investigate
-### Dashboard 1 — Executive Delivery Performance
-
-![Executive Delivery Performance](tableau/screenshots/executive_delivery_performance.png)
-
-### Dashboard 2 — Seller Performance & Customer Experience
 
 ![Seller Performance & Customer Experience](tableau/screenshots/seller_performance_customer_experience.png)
-## 10. Business Recommendations
+
+## 10. Power BI Dashboard — Delivery Performance & Seller Intelligence
+
+Developed an interactive Power BI dashboard to monitor e-commerce delivery performance, identify high-risk customer states, and evaluate seller-level delivery performance.
+
+### Key KPIs
+
+| KPI | Result |
+|---|---:|
+| Total delivered orders | 96,470 |
+| Late deliveries | 7,826 |
+| On-time deliveries | 88,644 |
+| Overall late delivery rate | 8.11% |
+
+### Dashboard Components
+
+- Overall delivery performance KPI cards.
+- Monthly late-delivery rate trend.
+- Late delivery counts by customer state.
+- Late delivery rates by customer state.
+- Top 10 sellers by late delivery orders.
+- Seller late delivery rates, considering sellers with at least 50 delivered orders.
+
+The September 2016 data point was excluded from the monthly trend visualization because it contained only one eligible delivered order, which was late. This avoids presenting a low-volume 100% rate as a representative monthly trend. Overall KPI calculations remain unchanged.
+
+### Tools & Technologies
+
+Power BI Desktop, DAX, Power Query, MySQL.
+
+### Dashboard File
+
+`powerbi/Olist_Ecommerce_Delivery_Performance_Dashboard.pbix`
+
+Download the PBIX file from the `powerbi` folder in this repository to explore the interactive dashboard in Power BI Desktop.
+
+## 11. Business Recommendations
 
 Based on the analysis:
 
@@ -181,7 +220,7 @@ Based on the analysis:
 
 These are analytical recommendations for further investigation, not confirmed explanations of the causes of delays.
 
-## 11. Project Limitations
+## 12. Project Limitations
 
 - The dataset represents historical e-commerce transactions from 2016–2018.
 - The analysis identifies associations and patterns, not causal relationships.
@@ -189,7 +228,7 @@ These are analytical recommendations for further investigation, not confirmed ex
 - The seller classification thresholds are analytical assumptions defined for this project.
 - Revenue associated with late orders was not treated as actual financial loss.
 
-## 12. Repository Structure
+## 13. Repository Structure
 
 ```text
 olist-ecommerce-operations-analytics/
@@ -211,14 +250,17 @@ olist-ecommerce-operations-analytics/
 │   ├── 04_seller_priority_summary.sql
 │   └── 05_customer_experience.sql
 │
-└── tableau/
-    ├── olist_analytics_portfolio.twbx
-    └── screenshots/
-        ├── executive_delivery_performance.png
-        └── seller_performance_customer_experience.png
+├── tableau/
+│   ├── olist_analytics_portfolio.twbx
+│   └── screenshots/
+│       ├── executive_delivery_performance.png
+│       └── seller_performance_customer_experience.png
+│
+└── powerbi/
+    └── Olist_Ecommerce_Delivery_Performance_Dashboard.pbix
 ```
 
-## 13. Project Outcome
+## 14. Project Outcome
 
 This project demonstrates practical experience in:
 
@@ -227,7 +269,7 @@ This project demonstrates practical experience in:
 - KPI definition and operational performance measurement.
 - Seller segmentation and performance analysis.
 - Customer review analysis.
-- Business-focused dashboard development using Tableau.
+- Business-focused dashboard development using Tableau and Power BI.
 - Translating analytical findings into operational recommendations.
 
 **Project Type:** Independent Portfolio Project
