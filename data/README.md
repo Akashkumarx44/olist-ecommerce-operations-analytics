@@ -38,3 +38,18 @@ The dataset contains approximately 100,000 e-commerce orders and related informa
 - Users should download the dataset directly from Kaggle.
 - The analysis uses historical data from 2016–2018.
 - Delivery performance calculations exclude delivered orders without valid actual or estimated delivery dates.
+
+## Processed Dataset
+
+**File:** `olist_delivery_analysis.csv`
+
+Generated using Python (Pandas) by extracting order data from the MySQL database.
+
+**Processing performed:**
+1. Filtered delivered orders with valid actual and estimated delivery dates.
+2. Calculated delivery duration in days.
+3. Classified deliveries as On Time or Late.
+4. Validated missing values, duplicate order IDs, and negative delivery durations.
+5. Exported the processed dataset as a CSV file.
+
+**Purpose:** Provides a processed order-level dataset for delivery performance analysis.
